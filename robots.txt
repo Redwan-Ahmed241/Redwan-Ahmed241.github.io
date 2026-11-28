@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
-Disallow: /index.html.bak
 
 Sitemap: https://redwan-ahmed241.github.io/sitemap.xml
