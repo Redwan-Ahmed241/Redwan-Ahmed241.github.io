@@ -1,0 +1,36 @@
+<svg width="180" height="180" viewBox="0 0 180 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    @media (prefers-color-scheme: light) {
+      .background { fill: #0066cc; }
+      .shield { fill: white; }
+      .cross { stroke: #0066cc; }
+      .lock { fill: #0066cc; }
+      .lock-detail { fill: white; }
+      .pulse { stroke: #00cc66; }
+    }
+    @media (prefers-color-scheme: dark) {
+      .background { fill: #0052a3; }
+      .shield { fill: white; }
+      .cross { stroke: #0052a3; }
+      .lock { fill: #0052a3; }
+      .lock-detail { fill: white; }
+      .pulse { stroke: #00ff7f; }
+    }
+  </style>
+  <defs>
+    <clipPath id="clip0_medisecure">
+      <rect width="180" height="180" rx="37" />
+    </clipPath>
+  </defs>
+  <g clip-path="url(#clip0_medisecure)">
+    <rect class="background" width="180" height="180" rx="37" />
+    <path class="shield" d="M90 35L45 55V95C45 130 65 158 90 175C115 158 135 130 135 95V55L90 35Z" />
+    <path class="cross" d="M95 70C95 89 85 105 72 112C88 112 102 98 102 80C102 62 88 48 72 48C85 55 95 62 95 70Z" fill="none" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path class="cross" d="M90 90L92 96L98 96L93 100L95 106L90 102L85 106L87 100L82 96L88 96Z" fill="none" stroke-width="2"/>
+    <circle class="lock" cx="90" cy="95" r="14" opacity="0.2"/>
+    <rect class="lock" x="83" y="100" width="14" height="16" rx="2"/>
+    <circle class="lock-detail" cx="90" cy="95" r="4"/>
+    <rect class="lock-detail" x="88" y="95" width="4" height="9"/>
+    <path class="pulse" d="M50 145Q60 145 65 135L72 150L80 130L88 145H112" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.9" fill="none"/>
+  </g>
+</svg>
