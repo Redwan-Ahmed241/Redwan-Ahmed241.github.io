@@ -1100,3 +1100,17 @@ section {
 .footer a:hover {
   text-decoration: underline;
 }
+
+/* Company / project logos */
+.org-logo {
+  display: block;
+  height: 32px;
+  width: auto;
+  max-width: 100%;
+  margin-bottom: 12px;
+  object-fit: contain;
+}
+.project-card .org-logo {
+  align-self: flex-start;
+  margin-right: auto;
+}
