@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 210" width="700" height="210">
+  <defs>
+    <linearGradient id="m" x1="0" y1="0" x2="0.35" y2="1"><stop offset="0" stop-color="#a7f3d0"/><stop offset="0.45" stop-color="#10b981"/><stop offset="1" stop-color="#047857"/></linearGradient>
+    <linearGradient id="s" x1="0" y1="0" x2="0.35" y2="1"><stop offset="0" stop-color="#0f5f46"/><stop offset="1" stop-color="#063a2b"/></linearGradient>
+    <linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0.6"/><stop offset="1" stop-color="#fff" stop-opacity="0.08"/></linearGradient>
+    <clipPath id="c"><path d="M20 70 L64 42 L64 204 L20 204Z M72 58 L128 142 L128 204 L72 120Z M136 42 L180 70 L180 204 L136 204Z M72 37 L100 19 L128 37 L128 128 L72 44Z M72 134 L119 204 L72 204Z"/></clipPath>
+  </defs>
+  <path d="M12 62 L100 6 L188 62" fill="none" stroke="url(#m)" stroke-width="7"/>
+  <path d="M72 37 L100 19 L128 37 L128 128 L72 44Z M72 134 L119 204 L72 204Z" fill="url(#s)"/>
+  <path d="M20 70 L64 42 L64 204 L20 204Z M72 58 L128 142 L128 204 L72 120Z M136 42 L180 70 L180 204 L136 204Z" fill="url(#m)"/>
+  <path clip-path="url(#c)" d="M0 0 H200 V78 C150 102 70 112 0 134 Z" fill="url(#g)"/>
+
+  <text x="224" y="112" font-family="Inter, system-ui, sans-serif" font-weight="700" font-size="88" fill="#ffffff">NeoScape</text>
+  <text x="228" y="170" font-family="'IBM Plex Mono', Consolas, monospace" font-weight="600" font-size="34" letter-spacing="9" fill="#10b981">PROPERTIES</text>
+</svg>
