@@ -7,13 +7,13 @@
       "profile": "profile.jpg",
       "about": "about-pic.png"
     },
-    "bio": "I am the Founder and CTO of FazeSoft, Managing Director of HomeNet BD (Pvt) Limited, and a Computer Science and Engineering graduate of United International University (November 2026). Skilled in React, Django, Supabase, TailwindCSS, and Figma — I aim to craft impactful software solutions and sleek user experiences."
+    "bio": "I am the Founder and CTO of FazeSoft, Managing Director of HomeNet BD (Pvt) Limited, and a Computer Science and Engineering graduate of United International University (2026). Skilled in React, Django, Supabase, TailwindCSS, and Figma — I aim to craft impactful software solutions and sleek user experiences."
   },
   "education": [
     {
       "degree": "BSc in Computer Science & Engineering",
       "institution": "United International University",
-      "status": "Graduated November 2026"
+      "status": "Graduated 2026"
     },
     {
       "degree": "HSC",
