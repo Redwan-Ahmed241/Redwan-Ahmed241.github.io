@@ -1114,3 +1114,10 @@ section {
   align-self: flex-start;
   margin-right: auto;
 }
+.org-logo-chip {
+  height: 56px;
+  padding: 6px 10px;
+  background: #fff;
+  border-radius: 10px;
+  box-sizing: content-box;
+}
