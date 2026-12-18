@@ -65,7 +65,7 @@ Optional (recommended):
 
 - GitHub: https://github.com/Redwan-Ahmed241
 - LinkedIn: https://www.linkedin.com/in/shah-redwan-ahmed-78b149249/
-- Email: sahmed221241@bscse.uiu.ac.bd
+- Email: shah.redwan.ahmed.safin@gmail.com
 
 ## License
 

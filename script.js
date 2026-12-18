@@ -79,7 +79,7 @@ document.addEventListener('DOMContentLoaded', function () {
         }
       } catch (error) {
         console.error('Error:', error);
-        alert('Failed to send message. Please try again or contact directly at sahmed221241@bscse.uiu.ac.bd');
+        alert('Failed to send message. Please try again or contact directly at shah.redwan.ahmed.safin@gmail.com');
       } finally {
         submitBtn.textContent = originalText;
         submitBtn.disabled = false;
